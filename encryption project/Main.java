@@ -7,8 +7,8 @@ class Main{
   void printt(Object o){ System.out.print(o);}
 
   void init(){
-      println("Original message : " + msg);
-      print(letter(msg));
+      print("Original message : " + msg);
+      print("converted message:" + letter(msg));
 
 
     char[] sub = new char[12];
@@ -47,7 +47,7 @@ class Main{
     String decodedMsg = subEncryption(encodedMsg, sub2, sub);
     System.out.println("Decoded: " + decodedMsg);
   }
-String Orginalmsg = "HAPPY"
+String Orginalmsg = "HAPPY";
 String msg = "HAPPY";
  String letter (String txt){
   String bld = "";
