@@ -7,7 +7,8 @@ class Main{
   void printt(Object o){ System.out.print(o);}
 
   void init(){
-     print(letter(msg));
+      println("Original message : " + msg);
+      print(letter(msg));
 
 
     char[] sub = new char[12];
