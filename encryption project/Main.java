@@ -47,7 +47,7 @@ class Main{
     String decodedMsg = subEncryption(encodedMsg, sub2, sub);
     System.out.println("Decoded: " + decodedMsg);
   }
-
+String Orginalmsg = "HAPPY"
 String msg = "HAPPY";
  String letter (String txt){
   String bld = "";
