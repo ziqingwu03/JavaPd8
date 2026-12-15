@@ -7,6 +7,7 @@ class Main{
   void printt(Object o){ System.out.print(o);}
 
   void init(){
+    //printout level 1
       print("Original message : " + msg);
       print("converted message:" + letter(msg));
 
@@ -39,7 +40,8 @@ class Main{
     sub2[9] = '\u27B3';  // d
     sub2[10] = '\u2726';  // a
     sub2[11] = '\u2761';  // y
-      
+
+      //print out level 3
     String msg2 = "Have a nice day ";
     String encodedMsg = subEncryption(msg2,sub,sub2);
     System.out.println("Encoded: " + encodedMsg);
@@ -47,6 +49,7 @@ class Main{
     String decodedMsg = subEncryption(encodedMsg, sub2, sub);
     System.out.println("Decoded: " + decodedMsg);
   }
+
 String Orginalmsg = "HAPPY";
 String msg = "HAPPY";
  String letter (String txt){
@@ -64,7 +67,6 @@ String msg = "HAPPY";
 
   }
   
-
 
   //Level3
 
@@ -94,8 +96,5 @@ String msg = "HAPPY";
     }
     return -1;
   }
-  int randInt(int lower, int upper){
-    int range = upper - lower;
-    return (int)(Math.random()*range+lower);
-  }
+ 
 }
