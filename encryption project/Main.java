@@ -11,7 +11,7 @@ class Main{
       print("Original message : " + msg);
       print("converted message:" + letter(msg));
 
-
+//print out level 3
     char[] sub = new char[12];
     sub[0] = 'H';
     sub[1] = 'a';
@@ -41,7 +41,6 @@ class Main{
     sub2[10] = '\u2726';  // a
     sub2[11] = '\u2761';  // y
 
-      //print out level 3
     String msg2 = "Have a nice day ";
     String encodedMsg = subEncryption(msg2,sub,sub2);
     System.out.println("Encoded: " + encodedMsg);
