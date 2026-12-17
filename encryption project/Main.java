@@ -8,9 +8,12 @@ class Main{
 
   void init(){
     //printout level 1
-      print("Original message : " + msg);
-      print("converted message:" + letter(msg));
-
+      print(" Level 1 Original message : " + msg);
+      print(" Level 2 converted message:" + letter(msg));
+//print out level 2
+    print("Level 2 orginal message :" + msg3);
+    print("Level 2 converted message :" + level2(msg3));
+      
 //print out level 3
     char[] sub = new char[12];
     sub[0] = 'H';
@@ -66,7 +69,19 @@ String msg = "HAPPY";
 
   }
   
+//level2
 
+String msg3 = "watermelon";
+
+      String level2(String txt){
+        String bld = "";
+        char[] letters = txt.toCharArray();
+        for (int i = letters.length - 2; i >= 0; i -= 2) {
+          bld += letters[i];
+          bld += letters[i + 1];
+        }
+        return bld;
+      }
   //Level3
 
 
@@ -95,5 +110,6 @@ String msg = "HAPPY";
     }
     return -1;
   }
- 
 }
+ 
+
