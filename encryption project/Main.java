@@ -52,7 +52,6 @@ class Main{
     System.out.println("Decoded: " + decodedMsg);
   }
 
-String Orginalmsg = "HAPPY";
 String msg = "HAPPY";
  String letter (String txt){
   String bld = "";
