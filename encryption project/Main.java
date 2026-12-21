@@ -9,7 +9,7 @@ class Main{
   void init(){
     //printout level 1
       print(" Level 1 Original message : " + msg);
-      print(" Level 2 converted message:" + letter(msg));
+      print(" Level 1 converted message:" + letter(msg));
 //print out level 2
     print("Level 2 orginal message :" + msg3);
     print("Level 2 converted message :" + level2(msg3));
