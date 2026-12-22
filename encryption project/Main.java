@@ -46,10 +46,10 @@ class Main{
 
     String msg2 = "Have a nice day ";
     String encodedMsg = subEncryption(msg2,sub,sub2);
-    System.out.println("Encoded: " + encodedMsg);
+    System.out.println("Level 3: " + encodedMsg);
 
     String decodedMsg = subEncryption(encodedMsg, sub2, sub);
-    System.out.println("Decoded: " + decodedMsg);
+    System.out.println("Level 3: " + decodedMsg);
   }
 
 String msg = "HAPPY";
